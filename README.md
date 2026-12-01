@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0073-set-matrix-zeroes) |
+| [0118-pascals-triangle](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0268-missing-number) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0118-pascals-triangle) |
 | [0403-frog-jump](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0403-frog-jump) |
 ## Stack
 |  |
