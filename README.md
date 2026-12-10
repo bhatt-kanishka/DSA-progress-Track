@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0739-daily-temperatures) |
+| [0860-lemonade-change](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0860-lemonade-change) |
 | [1254-number-of-closed-islands](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/1254-number-of-closed-islands) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Matrix
@@ -267,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0197-rising-temperature) |
+## Greedy
+|  |
+| ------- |
+| [0860-lemonade-change](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
