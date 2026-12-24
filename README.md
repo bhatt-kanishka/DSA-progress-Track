@@ -187,10 +187,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0543-diameter-of-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/1254-number-of-closed-islands) |
 ## Breadth-First Search
 |  |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0543-diameter-of-binary-tree) |
 ## Backtracking
 |  |
 | ------- |
@@ -276,4 +279,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0134-gas-station) |
 | [0860-lemonade-change](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0860-lemonade-change) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
