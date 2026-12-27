@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3360-stone-removal-game) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3370-smallest-number-with-all-set-bits) |
+| [3894-traffic-signal-color](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/bhatt-kanishka/DSA-progress-Track/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
